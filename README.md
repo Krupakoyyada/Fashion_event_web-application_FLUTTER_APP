@@ -1,17 +1,38 @@
-# fashion_event_system
+👗 Fashion Event Management System
 
-A new Flutter project.
+A Flutter web application integrated with Firebase to manage fashion events and track participant attendance in real time.
 
-## Getting Started
+🚀 Project Overview
 
-This project is a starting point for a Flutter application.
+This project allows users to:
+- Login using Firebase Authentication
+- View fashion events on a dashboard
+- Open event details pages
+- View participants list
+- Mark attendance as Present or Absent
+- Store and manage data using Firebase Firestore
 
-A few resources to get you started if this is your first Flutter project:
+Each event has its own image and background design, creating a modern fashion-themed UI experience.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+🚀 Features
+
+- Firebase Email/Password Login  
+- Fashion event dashboard with images  
+- Event detail pages with participants list  
+- Mark attendance (Present / Absent)  
+- Firestore database for real-time storage  
+- Live attendance count  
+
+🧰 Tech Stack
+
+- Flutter (Web)
+- Dart
+- Firebase Authentication
+- Cloud Firestore
+
+▶️ Run Project
+
+bash
+flutter pub get
+flutter run -d chrome
